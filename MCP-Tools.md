@@ -6,7 +6,7 @@ CodeBake supports the Model Context Protocol (MCP), which is a fancy way of sayi
 
 ## What Does This Mean for You?
 
-It means you can stay in your flow. Instead of alt-tabbing to a browser to update a ticket, you can just tell your AI (like Cursor or Zed) what you're doing, and it handles the paperwork.
+It means you can say goodbye to manual status updates. Instead of breaking your flow to alt-tab to a browser and move a ticket, you can just tell your AI (like Cursor or Zed) what you're doing, and it handles the paperwork. **Engineers save hours every week by letting the AI manage the board.**
 
 **Note:** You don't need to configure any JSON or write any code to make this work. Your AI assistant is already trained to use these tools. You just need to connect them.
 

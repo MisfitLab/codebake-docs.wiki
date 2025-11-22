@@ -22,7 +22,7 @@ A **Project** is a specific initiative you're working on, like "Mobile App Launc
 - Projects move through statuses like `Active` or `Completed` so you know what's currently in flight.
 
 ### Phases
-**Phases** are the milestones or stages of your project. Instead of one giant list of tasks, we break things down into manageable chunks.
+**Phases** are the milestones or stages of your project. We're framework-agnostic, so you can call them whatever you want—**Sprints**, **Blocks**, **Milestones**, or **Versions**.
 - Only one phase is **Active** at a time. This helps your team focus on what matters *now*.
 - When you finish a phase, the board clears off the completed tasks and brings in the next set. It's a great feeling!
 
@@ -34,19 +34,27 @@ A **Project** is a specific initiative you're working on, like "Mobile App Launc
 
 ## The Workflow
 
-We believe in keeping things simple. Tasks flow from left to right:
+We are a little dogmatic about statuses. After years of trying every complex workflow under the sun, we've found that the simplest solution is usually the best. You really only need 6 statuses:
 
-1. **Todo**: Ready to be picked up.
-2. **In Progress**: Someone is working on it right now.
-3. **Review**: The work is done and needs a second pair of eyes.
-4. **Done**: Finished and shipped!
+1. **TODO**: Ready to be picked up.
+2. **IN-PROGRESS**: Someone is working on it right now.
+3. **REVIEW**: The work is done and needs a second pair of eyes.
+4. **BLOCKED**: Stuck? Let your team know you need help.
+5. **CANCELLED**: Sometimes plans change, and that's okay.
+6. **DONE**: Finished and shipped!
 
-*Stuck?* Mark a task as **Blocked** to let your team know you need help.
+This simplicity keeps everyone aligned without over-engineering the process.
 
 ## Features You'll Use Every Day
 
 ### Real-Time Collaboration
 Everything in CodeBake updates instantly. If your teammate moves a card, you see it move. No refreshing required.
+
+### Activity Summaries
+Keep your Project Managers and Clients happy without the constant status meetings. The **Activity Summary** shows exactly what's been happening on a project at any time, giving stakeholders peace of mind and total visibility.
+
+### Meeting Mode
+We have specialized views designed specifically for online meetings. They help you go over tasks and prioritize them quickly, so you can spend less time talking about work and more time doing it.
 
 ### Markdown Everywhere
 We know developers love Markdown. You can use it in task descriptions, comments, and even this wiki!
@@ -60,6 +68,7 @@ This is our secret sauce. CodeBake is designed to be used by both humans and AI 
 
 - **Account Members**: People who are part of your organization.
 - **Project Members**: People who have access to a specific project.
+- **Guests**: You can add an **unlimited number of guests** to your project. This is perfect for keeping clients up to date—they can view status and add issues, but won't mess up your board.
 - **Owners**: The folks who can change settings and manage the team.
 
 ## A Few Tips for Success

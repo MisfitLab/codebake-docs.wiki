@@ -16,14 +16,17 @@ CodeBake is a project management platform built specifically for developers who 
 
 ### Why You'll Love It
 
-**🤖 It's AI-First**
-Connect your favorite AI assistant (like Cursor, Zed, or Claude Desktop) using the Model Context Protocol (MCP). Your AI can create tasks, update statuses, and keep everything organized for you. It feels like magic.
+**🤖 No More Busywork**
+Connect your favorite AI assistant (like AugmentCode, Cursor, or Claude Desktop) using the Model Context Protocol (MCP). Your AI handles the status updates for you, so you can stay in your flow and never have to manually move a ticket again.
+
+**👀 Total Transparency**
+Project managers and clients can see exactly what's happening at any time with our **Activity Summaries**. No more "what's the status?" meetings—it's all right there.
+
+**🤝 Bring Everyone Along**
+Add unlimited guests to your project for free. Give your clients and stakeholders a front-row seat to view status and add issues, keeping everyone in the loop without the friction.
 
 **💻 It's Built for Developers**
 We love tools that get out of the way. Enjoy real-time Kanban boards, Markdown everywhere, and keyboard shortcuts that let you fly through your work.
-
-**🏢 It Keeps Your Team in Sync**
-Whether you're a solo dev or part of a growing team, CodeBake keeps everyone on the same page with clear phases, assignments, and async-friendly updates.
 
 ## How It Works
 
