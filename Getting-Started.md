@@ -28,7 +28,7 @@ Once logged in:
 
 CodeBake is built for AI-native development.
 1. Navigate to your project settings.
-2. Follow the instructions to connect your preferred AI assistant (Cursor, Zed, etc.) using MCP.
+2. Follow the instructions to connect your preferred AI assistant ([AugmentCode](https://www.augmentcode.com/), [Cursor](https://cursor.com/), [Zed](https://zed.dev/), etc.) using MCP.
 3. Once connected, your AI can create tasks, update statuses, and read project details directly.
 
 ## Next Steps
