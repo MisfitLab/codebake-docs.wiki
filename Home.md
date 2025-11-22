@@ -48,7 +48,7 @@ Each project moves through phases, and tasks flow through statuses: `TODO` → `
 
 ## Getting Started
 
-1. **[Sign up](https://codebake.dev)** for a CodeBake account
+1. **[Sign up](https://app.codebake.ai)** for a CodeBake account
 2. **Create your first project** and initial phase
 3. **Add tasks** to your project board
 4. **Connect your AI assistant** using our MCP tools (optional but powerful!)
@@ -61,14 +61,14 @@ CodeBake is perfect for:
 - **Small teams** building products collaboratively  
 - **AI-assisted development** where agents help manage tasks
 - **Remote teams** needing async project visibility
-- **Open source projects** tracking contributions and progress
+
 
 ## Need Help?
 
 - 📖 Browse the documentation pages in the sidebar
-- 🐛 [Report issues](https://github.com/MisfitLab/codebake/issues) on GitHub
-- 💬 [Join discussions](https://github.com/MisfitLab/codebake/discussions) with the community
-- 🌐 Visit [codebake.dev](https://codebake.dev) to get started
+- 📧 Contact support for help
+
+- 🌐 Visit [codebake.ai](https://codebake.ai) to get started
 
 ---
 

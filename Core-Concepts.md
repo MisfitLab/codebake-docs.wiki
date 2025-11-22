@@ -120,7 +120,7 @@ CodeBake is designed for seamless AI agent integration:
 - **Bring Your Own Agent (BYOA)**: Connect AI assistants like Cursor, Zed, or custom agents
 - **Task Management**: AI agents can create, update, and complete tasks
 - **Project Queries**: Agents can retrieve project information and task lists
-- **Status Updates**: Automated task status transitions based on code changes
+- **Status Updates**: Automated task status transitions by your AI assistant
 
 ### AI-Friendly Design
 
