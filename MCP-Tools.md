@@ -1,45 +1,45 @@
 # MCP Tools
 
-CodeBake provides Model Context Protocol (MCP) tools that allow AI agents to interact with your projects programmatically. This enables seamless integration with AI assistants like Cursor, Zed, and custom agents.
+**Supercharge Your Workflow with AI**
 
-## What are MCP Tools?
+CodeBake supports the Model Context Protocol (MCP), which is a fancy way of saying we let your AI assistant talk directly to your project board. This is where the magic happens.
 
-MCP (Model Context Protocol) tools are standardized interfaces that allow AI agents to:
-- Query project information
-- Create and update tasks
-- Manage project phases
-- Track task progress
-- Add comments and collaborate
+## What Does This Mean for You?
 
-**Note:** You do not need to worry about the technical details of these tools. Your AI assistant (like Cursor or Zed) is already trained to use them effectively.
+It means you can stay in your flow. Instead of alt-tabbing to a browser to update a ticket, you can just tell your AI (like Cursor or Zed) what you're doing, and it handles the paperwork.
 
-## Available Capabilities
+**Note:** You don't need to configure any JSON or write any code to make this work. Your AI assistant is already trained to use these tools. You just need to connect them.
 
-Your AI assistant can perform the following actions on your behalf:
+## What Your AI Can Do
 
-### Project Management
-- **List Projects**: Find active projects and their details.
-- **Get Project Details**: Retrieve phases, tasks, and members for a specific project.
+Once connected, your AI assistant becomes a full member of your team. It can:
 
-### Task Management
-- **Find Tasks**: Search for tasks by status, assignee, or project.
-- **Create Tasks**: Add new tasks with titles, descriptions, and assignments.
-- **Update Tasks**: Change status, reassign, or modify task details.
-- **Move Tasks**: Transition tasks through the workflow (Todo -> In Progress -> Review -> Done).
+### 📋 Manage Your Projects
+- **Find things**: "What projects am I working on?"
+- **Get context**: "What's the current phase of the website redesign?"
 
-### Collaboration
-- **Comments**: Add and read comments on tasks.
-- **Context**: Understand the project structure and active phase.
+### ✅ Handle Tasks
+- **Create tasks**: "Add a task to fix the login bug."
+- **Update status**: "Mark task WEB-123 as done."
+- **Find work**: "What tasks are assigned to me?"
+- **Move things along**: "Move this task to Review."
 
-## Integration
+### 💬 Collaborate
+- **Read comments**: "What did Sarah say about this ticket?"
+- **Add notes**: "Add a comment that I'm investigating the API response."
 
-To use these tools, simply connect your CodeBake account to your AI assistant using the provided MCP server configuration in your project settings.
+## How to Use It
 
-Once connected, you can ask your AI things like:
-- "What tasks are assigned to me?"
-- "Create a new task for the login page."
-- "Move task CB-123 to Review."
-- "Summarize the current phase of the project."
+1. **Connect**: Go to your project settings and follow the steps to link your AI assistant.
+2. **Chat**: Just talk to your AI like you would a teammate.
+
+### Try saying things like:
+- "What's on my plate today?"
+- "Create a new task for the payment integration."
+- "I finished WEB-42, move it to review."
+- "Summarize the open tasks in this phase."
+
+It's that simple. Happy coding!
 
 ---
 

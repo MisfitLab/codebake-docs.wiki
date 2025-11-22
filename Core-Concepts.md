@@ -1,173 +1,72 @@
 # Core Concepts
 
-Understanding CodeBake's core concepts will help you make the most of the platform.
+Understanding how CodeBake is organized will help you get the most out of it. Don't worry, it's pretty straightforward!
 
-## Organizational Hierarchy
+## How We Organize Things
 
-CodeBake uses a multi-tenant architecture with the following hierarchy:
+CodeBake uses a simple hierarchy to keep your work tidy:
 
 ```
 Accounts
   └── Projects
        └── Phases
             └── Tasks
-                 └── Subtasks
 ```
 
 ### Accounts
-
-- Represent companies or organizations
-- Contain team members and multiple projects
-- Users belong to accounts via account membership with roles
-- Account membership is separate from project membership
+Think of an **Account** as your company or organization's headquarters. It holds all your team members and projects. You can belong to multiple accounts (like a personal one and a work one), but they are completely separate.
 
 ### Projects
-
-- Belong to accounts
-- Have a unique **task prefix** for generating human-readable task identifiers (e.g., "CB-123", "PROJ-42")
-- Contain phases and tasks
-- Track project status: `planning`, `active`, `on_hold`, `completed`, `archived`
-- Automatically create an initial phase on creation
+A **Project** is a specific initiative you're working on, like "Mobile App Launch" or "Website Redesign."
+- Each project has a unique **Task Prefix** (like `APP` or `WEB`) so you can easily identify tasks (e.g., `APP-101`).
+- Projects move through statuses like `Active` or `Completed` so you know what's currently in flight.
 
 ### Phases
-
-- Represent project stages or milestones
-- Ordered by position within a project
-- Only one phase per project can be `active` at a time
-- Phase statuses: `planned`, `active`, `on_hold`, `completed`, `cancelled`
-- When completing the last phase, the current board is cleared and the completed phase is shown below
+**Phases** are the milestones or stages of your project. Instead of one giant list of tasks, we break things down into manageable chunks.
+- Only one phase is **Active** at a time. This helps your team focus on what matters *now*.
+- When you finish a phase, the board clears off the completed tasks and brings in the next set. It's a great feeling!
 
 ### Tasks
+**Tasks** are the actual units of work.
+- They live on your board and move through statuses: `Todo` → `In Progress` → `Review` → `Done`.
+- You can assign them to people, add labels, and attach files.
+- If a task is too big, you can break it down into **Subtasks** (like `APP-101a`).
 
-- Individual work items within projects
-- Assigned to specific phases
-- Have unique identifiers using the project's task prefix (e.g., "CB-1", "CB-2")
-- Support task statuses: `todo`, `in_progress`, `review`, `blocked`, `done`, `cancelled`
-- Can be assigned to team members
-- Support subtasks (one level deep)
-- Can have attachments, comments, and labels
+## The Workflow
 
-### Subtasks
+We believe in keeping things simple. Tasks flow from left to right:
 
-- Child tasks that belong to a parent task
-- Automatically inherit the parent's phase
-- Have letter suffixes in their identifier (e.g., "CB-1a", "CB-1b")
-- Single-level nesting only (subtasks cannot have subtasks)
+1. **Todo**: Ready to be picked up.
+2. **In Progress**: Someone is working on it right now.
+3. **Review**: The work is done and needs a second pair of eyes.
+4. **Done**: Finished and shipped!
 
-## Task Workflow
+*Stuck?* Mark a task as **Blocked** to let your team know you need help.
 
-Tasks follow a standard workflow with status transitions:
-
-```
-TODO → IN_PROGRESS → REVIEW → DONE
-  ↓         ↓           ↓
-BLOCKED → (back to IN_PROGRESS)
-```
-
-### Task Statuses
-
-- **TODO**: Task is ready to be worked on
-- **IN_PROGRESS**: Task is actively being worked on
-- **REVIEW**: Task is complete and awaiting review
-- **BLOCKED**: Task cannot proceed due to dependencies or issues
-- **DONE**: Task is completed
-- **CANCELLED**: Task was cancelled and won't be completed
-
-### Moving Tasks
-
-The `move_task_to_next_step` operation transitions tasks through the workflow:
-- `TODO` → `IN_PROGRESS`
-- `IN_PROGRESS` → `REVIEW`
-- `REVIEW` → `DONE`
-- `BLOCKED` → `IN_PROGRESS`
-
-## Project Features
+## Features You'll Use Every Day
 
 ### Real-Time Collaboration
+Everything in CodeBake updates instantly. If your teammate moves a card, you see it move. No refreshing required.
 
-- Live Kanban boards with instant updates
-- Team presence indicators
-- Real-time task updates across all connected clients
+### Markdown Everywhere
+We know developers love Markdown. You can use it in task descriptions, comments, and even this wiki!
 
-### Task Management
+### AI Integration
+This is our secret sauce. CodeBake is designed to be used by both humans and AI agents.
+- **MCP Tools**: Your AI assistant can read and write to your project.
+- **Status Updates**: Your AI can automatically move tasks for you as you work.
 
-- Drag-and-drop task organization
-- Keyboard shortcuts for quick actions
-- Markdown support in task descriptions and comments
-- File attachments via S3-compatible storage
-- Task labels for categorization
+## Roles & Permissions
 
-### Phase Management
+- **Account Members**: People who are part of your organization.
+- **Project Members**: People who have access to a specific project.
+- **Owners**: The folks who can change settings and manage the team.
 
-- Create and organize project phases
-- Activate phases to focus team efforts
-- Complete phases when all tasks are done
-- Track phase progress and completion
+## A Few Tips for Success
 
-### Activity Tracking
-
-- Automatic activity logging for all changes
-- Track task status changes, assignments, and updates
-- Phase activation and completion events
-- Audit trail for project history
-
-## AI Integration
-
-CodeBake is designed for seamless AI agent integration:
-
-### MCP Tools
-
-- **Bring Your Own Agent (BYOA)**: Connect AI assistants like Cursor, Zed, or custom agents
-- **Task Management**: AI agents can create, update, and complete tasks
-- **Project Queries**: Agents can retrieve project information and task lists
-- **Status Updates**: Automated task status transitions by your AI assistant
-
-### AI-Friendly Design
-
-- Conversational error messages
-- Consistent response formats
-- Automatic project lookup by task prefix
-- Context-aware operations
-
-Learn more about [MCP Tools](MCP-Tools).
-
-## User Roles and Permissions
-
-### Account Membership
-
-- Users belong to accounts with specific roles
-- Roles control access to account-level features
-- Separate from project-level permissions
-
-### Project Membership
-
-- Users are added to projects as members
-- Project roles: `owner`, `member`
-- Owners have full control over project settings
-- Members can create and manage tasks
-
-## Best Practices
-
-### Project Organization
-
-1. **Use meaningful task prefixes**: Choose short, memorable prefixes (2-4 characters)
-2. **Organize with phases**: Break projects into logical phases or milestones
-3. **Keep tasks focused**: Each task should represent a single, completable unit of work
-4. **Use subtasks for breakdown**: Break complex tasks into smaller subtasks
-
-### Task Management
-
-1. **Update status regularly**: Keep task statuses current for accurate project tracking
-2. **Add descriptions**: Provide context in task descriptions using markdown
-3. **Use labels**: Categorize tasks with labels for easy filtering
-4. **Assign ownership**: Assign tasks to specific team members for accountability
-
-### Collaboration
-
-1. **Comment on tasks**: Use comments for discussions and updates
-2. **Attach relevant files**: Add screenshots, documents, or other files to tasks
-3. **Review regularly**: Move tasks to review status when ready for team feedback
-4. **Complete phases**: Mark phases as complete to track project progress
+- **Keep Phases Small**: It feels better to complete phases often than to be stuck in one forever.
+- **Use meaningful prefixes**: `API` is better than `PROJ1`.
+- **Let AI help**: Don't manually update everything—ask your AI assistant to "move task 123 to review."
 
 ---
 
