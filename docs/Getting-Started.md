@@ -41,9 +41,9 @@ This is the best part. CodeBake is built to work *with* your AI tools.
 
 You're all set up! Here are a few things you might want to explore next:
 
-- Learn about our [Core Concepts](Core-Concepts) to understand how we organize work.
-- Check out [MCP Tools](MCP-Tools) to see exactly what your AI assistant can do.
+- Learn about our [Core Concepts](Core-Concepts.md) to understand how we organize work.
+- Check out [MCP Tools](MCP-Tools.md) to see exactly what your AI assistant can do.
 
 ---
 
-[← Back to Home](Home)
+[← Back to Home](index.md)

@@ -79,4 +79,4 @@ This is our secret sauce. CodeBake is designed to be used by both humans and AI 
 
 ---
 
-[← Back to Home](Home) | [Next: MCP Tools →](MCP-Tools)
+[← Back to Home](index.md) | [Next: MCP Tools →](MCP-Tools.md)

@@ -6,9 +6,9 @@ We're so glad you're here! This documentation is designed to help you get the mo
 
 ## 📚 Where to Start
 
-- **[Getting Started](Getting-Started)** - Jump right in! Set up your account and create your first project.
-- **[Core Concepts](Core-Concepts)** - Learn how we organize things: accounts, projects, phases, and tasks.
-- **[MCP Tools](MCP-Tools)** - The magic part: connect your AI assistant to automate your workflow.
+- **[Getting Started](Getting-Started.md)** - Jump right in! Set up your account and create your first project.
+- **[Core Concepts](Core-Concepts.md)** - Learn how we organize things: accounts, projects, phases, and tasks.
+- **[MCP Tools](MCP-Tools.md)** - The magic part: connect your AI assistant to automate your workflow.
 
 ## What is CodeBake?
 
@@ -44,7 +44,7 @@ Projects move through **Phases**, and tasks flow through statuses: `TODO` → `I
 ## Ready to Dive In?
 
 1. **[Sign up](https://app.codebake.ai)** for your account.
-2. **Create your first project** and set up your first phase.
+2. **Create your first project** 
 3. **Add some tasks** to your board.
 4. **Connect your AI assistant** (this is where it gets fun!).
 
@@ -53,9 +53,9 @@ Projects move through **Phases**, and tasks flow through statuses: `TODO` → `I
 If you get stuck or just want to say hi:
 
 - 📖 Check out the guides in the sidebar.
-- 📧 Drop us a line at support if you need anything.
+- 📧 Drop us a line at hi@codebake.ai if you need anything.
 - 🌐 Visit [codebake.ai](https://codebake.ai) to learn more.
 
 ---
 
-*Ready to streamline your workflow? [Let's get started!](Getting-Started)*
+*Ready to streamline your workflow? [Let's get started!](Getting-Started.md)*

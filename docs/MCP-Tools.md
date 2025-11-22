@@ -22,7 +22,9 @@ Once connected, your AI assistant becomes a full member of your team. It can:
 - **Create tasks**: "Add a task to fix the login bug."
 - **Update status**: "Mark task WEB-123 as done."
 - **Find work**: "What tasks are assigned to me?"
-- **Move things along**: "Move this task to Review."
+- **Move things along**: "Mark this task as completed."
+    - which automatically adds a comment to the task of what was done
+    - and marks it as ready for review
 
 ### 💬 Collaborate
 - **Read comments**: "What did Sarah say about this ticket?"
@@ -34,6 +36,7 @@ Once connected, your AI assistant becomes a full member of your team. It can:
 2. **Chat**: Just talk to your AI like you would a teammate.
 
 ### Try saying things like:
+- "Let's work on TASK-123"
 - "What's on my plate today?"
 - "Create a new task for the payment integration."
 - "I finished WEB-42, move it to review."
@@ -43,4 +46,4 @@ It's that simple. Happy coding!
 
 ---
 
-[← Back to Core Concepts](Core-Concepts) | [Back to Home](Home)
+[← Back to Core Concepts](Core-Concepts.md) | [Back to Home](index.md)
