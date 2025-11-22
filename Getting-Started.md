@@ -7,6 +7,7 @@ Welcome to CodeBake! This guide will help you set up your account and start mana
 1. Visit [https://app.codebake.ai](https://app.codebake.ai).
 2. Click **Sign Up**.
 3. Enter your email or sign in with a provider.
+4. Enter the name of your account or organization that your projects will be organized under
 
 ## 2. Create Your First Project
 
