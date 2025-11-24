@@ -53,7 +53,7 @@ Projects move through **Phases**, and tasks flow through statuses: `TODO` → `I
 If you get stuck or just want to say hi:
 
 - 📖 Check out the guides in the sidebar.
-- 📧 Drop us a line at support@codebake.ai if you need anything.
+- 📧 Drop us a line at support[at]codebake[dot]ai if you need anything.
 - 🌐 Visit [codebake.ai](https://codebake.ai) to learn more.
 
 ---
